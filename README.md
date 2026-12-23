@@ -1,8 +1,8 @@
 # <a href="https://github.com/urntt/minecraft-mods"><img src="https://github.com/urntt.png" width="48" height="48" align="center" alt=""> urntt's Minecraft Mods </a>
 
-English | [中文](#中文)
-
 ## English
+
+English | [中文](#中文)
 
 A collection of my Minecraft: Java Edition mods.
 
@@ -102,11 +102,9 @@ Please respect server rules. If you get banned for using these mods, please don'
 - <a href="https://github.com/urntt/nojumpdelay-legacy"><img src="https://raw.githubusercontent.com/urntt/nojumpdelay-legacy/main/src/main/resources/assets/nojumpdelay/icon.png" width="24" height="24" align="center" alt=""> nojumpdelay-legacy </a> — archived predecessor.
 - [minecraft-server-status](https://github.com/urntt/minecraft-server-status) — standalone Flask web tool for checking Java server status.
 
----
+## 中文
 
 [English](#english) | 中文
-
-## 中文
 
 一些我给 Java 版 Minecraft 做的小玩意。
 
