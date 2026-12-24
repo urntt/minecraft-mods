@@ -1,4 +1,4 @@
-# <a href="https://github.com/urntt/minecraft-mods"><img src="https://github.com/urntt.png" width="24" height="24" align="center" alt=""> urntt's Minecraft Mods </a>
+# <a href="https://github.com/urntt/minecraft-mods"><img src="https://github.com/urntt.png" width="48" height="48" align="center" alt=""> urntt's Minecraft Mods </a>
 
 ## English
 
